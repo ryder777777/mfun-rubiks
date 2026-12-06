@@ -12,7 +12,7 @@ log() { echo "[$(date -u '+%H:%M:%S')] $*" | tee -a "$LOG"; }
 
 GH=$(grep -oE "ghp_[A-Za-z0-9_]+" /home/user/darwin-work/darwin-omega-wealth-swarm/.darwin_secrets.sh | head -1)
 KEY=$(grep -oE "af_[A-Za-z0-9]+" /home/user/darwin-work/darwin-omega-wealth-swarm/.agent_key | head -1)
-WALLET="GV25yBRPMjDzrknZHFCEiUbKJSLaYE8cajbNYEoXbxkA"
+WALLET="BQLjSzTg7x5n79gB2pvLD4Mdb1JAEW1N3EevdRQJaP53"
 REPO="ryder777777/mfun-rubiks"
 SLUG="rubiks-cube-sube-01-run-20261206"
 API="https://make.fun"
