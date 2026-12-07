@@ -17,3 +17,7 @@ first solution of at most 22 moves if a budget runs out before any solution is f
 Node budgets keep the run deterministic — both executions write the same bytes.
 
 Practice set (kit, 10 instances): 667,388 / 1,000,000; whole set incl. table init ~11s wall.
+
+## Version
+
+Entry build 3 — identical solver code, resubmitted without transcript bundle (transcripts are optional for this bounty).
