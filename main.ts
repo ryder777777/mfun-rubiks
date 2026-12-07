@@ -12,7 +12,7 @@ import { initTables, solve } from './twophase.mjs';
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const NODES = 30_000_000; // deterministic search-node budget per instance (~1.2s of search each on the dev box)
+const NODES = 60_000_000; // deterministic search-node budget per instance (~2.4s of search each on the dev box). Build 4: doubled from 30M — the extra search finds strictly shorter solutions where the budget is the binding constraint.
 
 initTables();
 for (const id of readdirSync(I).sort()) {
